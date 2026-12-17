@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 536" font-family="system-ui,sans-serif">
+<rect width="880" height="536" fill="#070b12"/>
+<text x="40" y="48" fill="#eef4f8" font-size="26" font-weight="700">Door-to-door time by mode — 8 km trip</text>
+<text x="40" y="76" fill="#9db0bd" font-size="15">ARA 1061 Urban Mobility Guide · demo values</text>
+<text x="40" y="112" fill="#eef4f8" font-size="16">Bike</text>
+<rect x="40" y="122" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="122" width="168" height="14" rx="7" fill="#8b7bff"/>
+<text x="580" y="134" fill="#8b7bff" font-size="16" font-weight="700">31 min · score 93</text>
+<text x="40" y="176" fill="#eef4f8" font-size="16">Metro</text>
+<rect x="40" y="186" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="186" width="103" height="14" rx="7" fill="#8b7bff"/>
+<text x="580" y="198" fill="#8b7bff" font-size="16" font-weight="700">19 min · score 90</text>
+<text x="40" y="240" fill="#eef4f8" font-size="16">Bus</text>
+<rect x="40" y="250" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="250" width="185" height="14" rx="7" fill="#8b7bff"/>
+<text x="580" y="262" fill="#8b7bff" font-size="16" font-weight="700">34 min · score 78</text>
+<text x="40" y="304" fill="#eef4f8" font-size="16">Walk</text>
+<rect x="40" y="314" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="314" width="520" height="14" rx="7" fill="#8b7bff"/>
+<text x="580" y="326" fill="#8b7bff" font-size="16" font-weight="700">96 min · score 60</text>
+<text x="40" y="368" fill="#eef4f8" font-size="16">Car</text>
+<rect x="40" y="378" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="378" width="111" height="14" rx="7" fill="#8b7bff"/>
+<text x="580" y="390" fill="#8b7bff" font-size="16" font-weight="700">20 min · score 55</text>
+<text x="40" y="432" fill="#eef4f8" font-size="16">Ride-hail</text>
+<rect x="40" y="442" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="442" width="120" height="14" rx="7" fill="#8b7bff"/>
+<text x="580" y="454" fill="#8b7bff" font-size="16" font-weight="700">22 min · score 38</text>
+</svg>
