@@ -1,0 +1,45 @@
+{
+  "distance_km": 5.5,
+  "modes": [
+    {
+      "name": "Walk",
+      "speed_kmh": 5,
+      "cost_per_km": 0,
+      "fixed_cost": 0,
+      "co2_g_per_km": 0,
+      "wait_min": 0
+    },
+    {
+      "name": "Bike",
+      "speed_kmh": 15,
+      "cost_per_km": 0.05,
+      "fixed_cost": 0,
+      "co2_g_per_km": 0,
+      "wait_min": 1
+    },
+    {
+      "name": "Bus",
+      "speed_kmh": 16,
+      "cost_per_km": 0,
+      "fixed_cost": 4.4,
+      "co2_g_per_km": 68,
+      "wait_min": 7
+    },
+    {
+      "name": "Metro",
+      "speed_kmh": 31,
+      "cost_per_km": 0,
+      "fixed_cost": 5.2,
+      "co2_g_per_km": 28,
+      "wait_min": 4
+    },
+    {
+      "name": "Car",
+      "speed_kmh": 24,
+      "cost_per_km": 1.9,
+      "fixed_cost": 0,
+      "co2_g_per_km": 192,
+      "wait_min": 2
+    }
+  ]
+}
